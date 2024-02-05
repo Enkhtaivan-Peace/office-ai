@@ -10,7 +10,9 @@
     h2,
     h3,
     h4,
-    h5 {
+    h5,
+    h6
+     {
         @apply text-white font-tekoLight font-300 leading-normal;
     }
 
@@ -47,6 +49,10 @@
 
     h5 {
         @apply text-20;
+    }
+
+    h6 {
+        @apply text-18;
     }
   
     p,

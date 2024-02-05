@@ -2,7 +2,6 @@ import { useSiteGlobalCtx } from 'common/global/useSiteGlobalCtx'
 import { getCookie, removeCookie } from 'common/storage/cookieStorage'
 import { isTokenEnded } from 'common/token/token'
 import Dropdown from 'components/ui/dropdown/Dropdown'
-import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import React, { useEffect, useState } from 'react'
 import SiteNavbarItem from './SiteNavbarItem'
@@ -36,17 +35,17 @@ function SiteNavbar() {
 
     const menuItems: IMenuItem[] = [
         {
-            text: 'INTRODUCTION',
-            href: '/',
+            text: 'LOGIN',
+            href: '/login',
         },
-        {
-            text: 'STATISTICS',
-            href: '/statistics',
-        },
-        {
-            text: 'HISTORY',
-            href: '/history',
-        },
+        // {
+        //     text: 'STATISTICS',
+        //     href: '/statistics',
+        // },
+        // {
+        //     text: 'HISTORY',
+        //     href: '/history',
+        // },
     ]
 
     return (
@@ -56,7 +55,7 @@ function SiteNavbar() {
                     <SiteNavbarItem key={'menu-' + idx} {...menuItem} />
                 ))}
                 <li>
-                    {authState ? (
+                    {authState && (
                         <>
                             <div
                                 className="flex gap-[5px] text-[#888888] font-tekoRegular text-[30px] items-center relative cursor-pointer"
@@ -100,8 +99,6 @@ function SiteNavbar() {
                                 </div>
                             </Dropdown>
                         </>
-                    ) : (
-                        <Link href={'/login'}>SIGN IN</Link>
                     )}
                 </li>
             </ul>
