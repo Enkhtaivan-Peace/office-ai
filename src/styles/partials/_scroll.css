@@ -3,9 +3,9 @@
     scrollbar-gutter: stable;
 }
 .floating-scrollbar::-webkit-scrollbar{
-    width: 0.5em;
+    @apply w-6;
 }
 .floating-scrollbar:hover::-webkit-scrollbar-thumb {
     border-radius: 100vw;
-    background-color: #a3de8a;
+    @apply bg-gray-100;
 }

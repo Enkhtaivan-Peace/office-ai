@@ -10,7 +10,7 @@
 }
 
 .medium-wrapper { 
-    @apply w-[917px] mx-auto; 
+    @apply max-w-[917px] mx-auto; 
 }
 
 .auto-grid {

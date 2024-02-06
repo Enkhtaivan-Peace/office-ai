@@ -8,8 +8,8 @@ button,
 }
 .outline-btn {
     @apply text-18 font-notoRegular leading-normal bg-transparent border border-blackPurple;
-    &:hover {
-        @apply bg-transparent;
-    } 
 }
 
+.rounded-btn { 
+    @apply inline-block py-3 px-15 md:py-1 md:px-10 bg-slate-300 text-white text-center rounded-full;
+}

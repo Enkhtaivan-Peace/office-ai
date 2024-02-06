@@ -49,6 +49,10 @@ export const GrayBtntw = tw.button`
    hover:bg-gray-300
 `
 
+export const RoundBtnTw = tw.button`
+    rounded-btn
+`
+
 export function GhostBtn(props: IButton) {
     const { onClick, children } = props
 
